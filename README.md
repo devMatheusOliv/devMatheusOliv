@@ -1,19 +1,12 @@
-<div align="center">
+# Matheus Oliveira
 
-# Olá, sou Matheus Oliveira! 👋
+Curso Engenharia de Software na Universidade de Mogi das Cruzes (7º semestre) e busco estágio em desenvolvimento de software.
 
-Estudante de Engenharia de Software na UMC.
+Tenho trabalhado com TypeScript e PostgreSQL em um sistema de reservas de laboratórios. Um dos desafios foi impedir que duas pessoas confirmassem o mesmo horário, mesmo quando os pedidos chegam juntos.
 
-Compartilho por aqui minhas atividades da faculdade e o que estou aprendendo.
+## Projetos
 
-<a href="https://www.instagram.com/m4theus.oliv/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://www.linkedin.com/in/matheus-olive"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/devMatheusOliv"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="mailto:matheus.luiz0524@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+- [Classificação com SVM](https://github.com/devMatheusOliv/heart-attack-detection-svm) · Projeto em equipe apresentado no UMC Summit. Comparamos modelos em Python com scikit-learn e documentamos o método, os resultados e as limitações. [Ver pôster](https://github.com/devMatheusOliv/heart-attack-detection-svm/blob/main/poster/poster_preview.jpg).
+- [Inteligência Artificial](https://github.com/devMatheusOliv/Inteligencia-Artificial-2026) · Notebooks e exercícios da disciplina na UMC.
 
-## 📊 Estatísticas do GitHub
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=devMatheusOliv&show_icons=true&theme=react&hide_border=true" alt="Estatísticas do GitHub de Matheus Oliveira" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devMatheusOliv&layout=compact&langs_count=7&theme=react&hide_border=true" alt="Linguagens mais utilizadas" />
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/matheus-olive)
